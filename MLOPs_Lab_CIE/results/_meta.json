@@ -1,0 +1,13 @@
+{
+  "best_model": "RandomForest",
+  "best_run_id": "b4df21abc9f9421bb29a121282ee6499",
+  "experiment_id": "806441207980223075",
+  "experiment_name": "audittrail-audit-completion-days",
+  "v1_version": 1,
+  "v1_run_id": "b4df21abc9f9421bb29a121282ee6499",
+  "production_version": 2,
+  "production_mae": 3.6145,
+  "v2_version": 2,
+  "v2_run_id": "783961317d4f4b2bba531e3f5de1c2ee",
+  "v2_mae": 3.6145
+}

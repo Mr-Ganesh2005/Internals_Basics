@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "audittrail-audit-completion-days-predictor",
+  "alias_name": "production",
+  "champion_version": 1,
+  "challenger_version": 2,
+  "action": "promoted"
+}

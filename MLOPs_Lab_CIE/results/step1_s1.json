@@ -1,0 +1,22 @@
+{
+  "experiment_name": "audittrail-audit-completion-days",
+  "models": [
+    {
+      "name": "LinearRegression",
+      "mae": 4.834,
+      "rmse": 5.3666,
+      "r2": 0.2657,
+      "mape": 14.2548
+    },
+    {
+      "name": "RandomForest",
+      "mae": 4.3708,
+      "rmse": 6.0933,
+      "r2": 0.0533,
+      "mape": 13.0104
+    }
+  ],
+  "best_model": "RandomForest",
+  "best_metric_name": "mae",
+  "best_metric_value": 4.3708
+}

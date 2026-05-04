@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "audittrail-audit-completion-days-predictor",
+  "version": 1,
+  "run_id": "b4df21abc9f9421bb29a121282ee6499",
+  "source_metric": "mae",
+  "source_metric_value": 4.3708
+}
